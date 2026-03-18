@@ -22,4 +22,10 @@ public class CustomerServiceImpl implements CustomerService
 		return null;
 	}
 
+	@Override
+	public String customerRegistration(Customer customer) {
+		customerRepository.save(customer);
+		return "Customer Registered Successfully";
+	}
+
 }
